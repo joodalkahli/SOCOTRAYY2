@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- <i class="fa-solid fa-bars"></i> -->
+    <title>SOCOTARY</title>
+    <link rel="stylesheet" href="CSS/stylec.css">
+            <link rel="stylesheet" href="color.css">
+
+
+	
+	</head>
+<body>
+    <header>
+        <div class="logo">
+           <div class="manu" ><i class="fa-solid fa-bars"></i></div>
+            <h4>SOCOTARY</h4>
+        </div>
+          <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">الحلويات</a></li>
+                <li><a href="order.html">الطلبات</a></li>
+                <li><a href="story.html">عن سقطرتي</a></li>
+                 <li><a href="contact.html">تواصل معنا</a></li>
+                 <li><a href="my.html">عن المشروع</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <main>
+            <h1>سقطرتي</h1>
+            <p>اختر حلوياتك المفضلة وأنت في مكانك وسنوصلها لحيث ما أنت بأسرع وقت <br> انغمس في تشكيلة فريدة من الحلويات الطازجة والمصنوعة بمهارة اطلب الآن وامنح نفسك لحظات لا تنسى </p>
+            <button type="button"><a href="about.html">تصفح حلوياتنا</a></button>
+            <div class="info-bar">
+                <div class="info-section right">
+                    <div><span>780550011</span> 📞</div>
+                    <div><span>783103030</span> 📞</div>
+                </div>
+                
+                <div class="info-section middle">
+                    <div>441999 ☎️</div>
+                    <div>socotraty 🌐</div>
+                </div>
+
+                <div class="info-section left">
+                    <div class="address">الستين الجنوبي</div>
+                    <div class="sub-address"><h3>جوار ياركس للسفريات</h3></div>
+                </div>
+            </div>
+        </main>
+        <aside>
+            <div class="card card-1">
+	
+</div>
+        </aside>
+    </div>
+</body>
+</html>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+	

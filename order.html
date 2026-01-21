@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <title>الطلبات | سقطرتي</title>
+    <link rel="stylesheet" href="CSS/styleo.css">
+    </head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h4>SOCOTRATY</h4>
+        </div>
+         <nav>
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="about.html">الحلويات</a></li>
+                <li><a href="order.html">الطلبات</a></li>
+                <li><a href="story.html">عن سقطرتي</a></li>
+                 <li><a href="contact.html">تواصل معنا</a></li>
+                 <li><a href="my.html">عن المشروع</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="welcome-text">
+             <h1>اطلب حلوياتك من سقطرتي</h1>
+        <p>نسعد بتجهيز طلبك بكل حب واهتمام</p>
+        </div>
+        <form class="order-form">
+            
+            <label>الاسم الكامل</label>
+            <input type="text" placeholder="اكتب اسمك" required>
+
+            <label>رقم الهاتف</label>
+            <input type="tel" placeholder="783103030" required>
+
+            <label>نوع الحلوى</label>
+            <select required>
+                <option value="">اختر الحلوى</option>
+                <option>قمع سقطرتي</option>
+                <option>لفة الفانيلا الأصيلة</option>
+                <option>إكلير بالفستق</option>
+                <option>بقلاوة صدفيّة</option>
+            </select>
+
+            <label>الكمية</label>
+            <input type="number" min="1" placeholder="مثال: 2" required>
+
+            <label>ملاحظات</label>
+            <textarea placeholder="أي ملاحظات خاصة بالطلب"></textarea>
+
+            <button type="submit">إرسال الطلب</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>© جميع الحقوق محفوظة لمحل حلويات سقطرتي</p>
+    </footer>
+
+</body>
+</html>
